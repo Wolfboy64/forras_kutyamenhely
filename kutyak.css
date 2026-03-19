@@ -1,0 +1,42 @@
+.color-light {
+    background-color: lightgreen !important;
+}
+nav {
+    background-color: lightgreen;
+}
+header {
+    background: url('./forras/images/shelter_header_banner.svg');
+    height: 250px;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.4) !important;
+    color: white;
+    position: absolute;
+    align-self: right;
+    padding: 30px;
+}
+
+.overlay h1 {
+    font-size: 2rem;
+}
+
+.card {
+    background-color: #10d070;
+    border: none;
+    border-radius: 10px;
+}
+
+.card .btn {
+    background-color: #2e8b57;
+    border: none;
+}
+.table-success {
+    background-color: #10d070 !important;
+}
+.btn-color {
+    background-color: #2e8b57;
+    border: none;
+    width: 100%;
+}

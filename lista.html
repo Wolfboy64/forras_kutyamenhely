@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./forras/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./kutyak.css">
+</head>
+<body>
+    <nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+        <div class="container">
+            <a href="./index.html" class="navbar-brand">Kutyamenhely</a>
+        </div>
+        <ul class="nav">
+            <li class="nav-item">
+                <a href="./index.html" class="nav-link">Főoldal</a>
+            </li>
+            <li class="nav-item">
+                <a href="./lista.html" class="nav-link">Kutyák listája</a>
+            </li>
+            <li class="nav-item">
+                <a href="./uj_kutya.html" class="nav-link">Új kutya</a>
+            </li>
+            <li class="nav-item">
+                <a href="./kep_modositas.html" class="nav-link">Kép módosítás</a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <div class="container mt-5">
+        <h2>Kutyák listája</h2>
+        <p class="text-muted">Minta adatok</p>
+
+            <div class="table-container">
+                <table class="table table-bordered table-hover align-middle">
+                    <thead class="table-success">
+                        <tr>
+                            <th>ID</th>
+                            <th>Név</th>
+                            <th>Fajta</th>
+                            <th>Kor</th>
+                            <th>Súly</th>
+                            <th>Kép</th>
+                            <th>Művelet</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Bodri</td>
+                            <td>Puli</td>
+                            <td>5</td>
+                            <td>14 kg</td>
+                            <td>kepek/bodri.jpg</td>
+                            <td>
+                                <button class="btn btn-outline-danger btn-sm">Törlés</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Luna</td>
+                            <td>Labrador</td>
+                            <td>3</td>
+                            <td>25 kg</td>
+                            <td>Nincs kép</td>
+                            <td>
+                                <button class="btn btn-outline-danger btn-sm">Törlés</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

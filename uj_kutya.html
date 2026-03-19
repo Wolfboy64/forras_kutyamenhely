@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./forras/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./kutyak.css">
+</head>
+<body>
+    <nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+        <div class="container">
+            <a href="./index.html" class="navbar-brand">Kutyamenhely</a>
+        </div>
+        <ul class="nav">
+            <li class="nav-item">
+                <a href="./index.html" class="nav-link">Főoldal</a>
+            </li>
+            <li class="nav-item">
+                <a href="./lista.html" class="nav-link">Kutyák listája</a>
+            </li>
+            <li class="nav-item">
+                <a href="./uj_kutya.html" class="nav-link">Új kutya</a>
+            </li>
+            <li class="nav-item">
+                <a href="./kep_modositas.html" class="nav-link">Kép módosítás</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <form class="container">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Kutya kiválasztása</label>
+                <select class="form-select" aria-label="Default select example">
+                    <option selected>Válassz egy kutyát</option>
+                    <option value="1">Bodri</option>
+                    <option value="2">Morzsi</option>
+                    <option value="3">Pötyi</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputPassword1" class="form-label">új képlink</label>
+                <input type="text" class="form-control" id="exampleInputPassword1">
+            </div>
+            <button type="submit" class="btn btn-color">Submit</button>
+        </form>
+    </main>
+    
+</body>
+</html>

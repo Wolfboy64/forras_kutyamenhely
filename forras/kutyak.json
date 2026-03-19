@@ -1,0 +1,18 @@
+[
+  {
+    "ID": "1",
+    "Név": "Bodri",
+    "Fajta": "Puli",
+    "Kor": "5",
+    "Súly": "14 kg",
+    "Kép": "kepek/bodri.jpg"
+  },
+  {
+    "ID": "2",
+    "Név": "Luna",
+    "Fajta": "Labrador",
+    "Kor": "3",
+    "Súly": "25 kg",
+    "Kép": "Nincs kép"
+  }
+]
